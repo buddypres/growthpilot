@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "growthpilot-marketplace",
+  "description": "Local marketplace for GrowthPilot, an AI SEO, AEO, GEO and digital marketing assistant for agencies.",
+  "owner": {
+    "name": "GrowthPilot"
+  },
+  "plugins": [
+    {
+      "name": "growthpilot",
+      "description": "Agency-grade AI marketing assistant: technical and on-page SEO, AEO (answer engines), GEO (generative AI visibility), local SEO, content, social, ads, email and client reporting, with per-client workspaces.",
+      "source": "./plugins/growthpilot",
+      "category": "marketing",
+      "version": "1.0.0"
+    }
+  ]
+}

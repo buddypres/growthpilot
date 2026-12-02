@@ -1,0 +1,9 @@
+{
+  "name": "growthpilot",
+  "version": "1.0.0",
+  "description": "Agency-grade AI marketing assistant: technical and on-page SEO, AEO (answer engines), GEO (generative AI visibility), local SEO, content, social, ads, email and client reporting, with per-client workspaces.",
+  "author": {
+    "name": "GrowthPilot"
+  },
+  "keywords": ["seo", "aeo", "geo", "ai-visibility", "digital-marketing", "agency", "content", "ads", "email", "reporting"]
+}

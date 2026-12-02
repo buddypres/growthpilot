@@ -1,0 +1,17 @@
+# Client workspaces hold private client data. Never commit them.
+/growthpilot/
+/clients/
+/active-client.txt
+
+# Secrets and local settings
+.env
+.env.*
+*.key
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
